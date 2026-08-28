@@ -1,0 +1,10 @@
+.DS_Store
+build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+!*.xcodeproj/project.pbxproj
+.swiftpm/
+FionaKit/.build/
+xcuserdata/
+*.moved-aside
